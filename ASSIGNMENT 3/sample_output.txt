@@ -1,0 +1,37 @@
+Sentence                                                                 Found Parses States TD-steps   ms
+The payment failed                                                       yes        1    123      252  0.2
+My order has arrived                                                     yes        1    143      646  0.2
+The orders have arrived                                                  yes        1    133      638  0.3
+The item that I ordered is damaged                                       yes        1    223    11403  0.2
+I think that the parcel is delayed                                       yes        1    219    13973  0.2
+The agent sent me the invoice                                            yes        1    217     4928  0.5
+Cancel the order                                                         yes        1    119      320  0.1
+Send me the invoice                                                      yes        1    161     1245  0.2
+Pay by card                                                              yes        1    122      343  0.2
+Please change my delivery address                                        yes        1    174     2978  0.2
+Has my order been shipped                                                yes        1    113     1450  0.1
+Can you refund my payment                                                yes        1    185     1779  0.4
+Is the blue shoe available                                               yes        1    111     1438  0.1
+Did the customer receive the parcel                                      yes        1    188     4155  0.2
+Who cancelled the order                                                  yes        1    142      803  0.2
+What did the customer return                                             yes        1    141     1840  0.2
+Where is my order                                                        yes        1     95      552  0.1
+When will the parcel arrive                                              yes        1    143     1410  0.4
+Track the parcel with the mobile app                                     yes        2    201    26928  0.2
+Return the shoes in the original box                                     yes        2    194    26234  0.3
+I want a refund for the item in the box                                  yes        5    290   361432  0.4
+Check the status of the order in my account                              yes        5    263   236963  0.4
+Check the payment for the order on the app                               yes        5    263   236963  0.4
+Cancel the order for the shoes with the coupon                           yes        5    259   236447  0.4
+Send the invoice to the customer in the app                              yes        5    312   364503  1.3
+Return the damaged item and refund my payment                            yes        2    295    75636  0.4
+The customer who ordered the shoes wants a refund                        no         0    112    71325  0.1
+I can track the new orders and the delayed parcels in my account today   yes        7    496  3000000  5.1
+The orders has arrived                                                   no         0    102      623  0.2
+These parcel is delayed                                                  no         0     72      546  0.1
+Me want a refund                                                         no         0     58      528  0.1
+A invoices failed                                                        no         0     65      227  0.1
+The customer return the shoes to                                         no         0    112     4211  0.2
+Cancel                                                                   no         0     79       40  0.1
+The payment failed the order                                             no         0    123     1672  0.2
+Give the refund                                                          no         0    130      259  0.2

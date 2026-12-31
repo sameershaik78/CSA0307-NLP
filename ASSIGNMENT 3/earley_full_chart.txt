@@ -1,0 +1,231 @@
+
+S[0]
+  S → • Sd, 0                                                  Predictor
+  S → • VP[base], 0                                            Predictor
+  S → • S Conj S, 0                                            Predictor
+  S → • Have[sg] NP[sg,nom] Been VP[pass], 0                   Predictor
+  S → • Have[pl] NP[pl,nom] Been VP[pass], 0                   Predictor
+  S → • Have[sg] NP[sg,nom] VP[ppart], 0                       Predictor
+  S → • Have[pl] NP[pl,nom] VP[ppart], 0                       Predictor
+  S → • Do[sg] NP[sg,nom] VP[base], 0                          Predictor
+  S → • Do[pl] NP[pl,nom] VP[base], 0                          Predictor
+  S → • Modal NP[sg,nom] VP[base], 0                           Predictor
+  S → • Modal NP[pl,nom] VP[base], 0                           Predictor
+  S → • Be[sg] NP[sg,nom] AP, 0                                Predictor
+  S → • Be[pl] NP[pl,nom] AP, 0                                Predictor
+  S → • Be[sg] NP[sg,nom] VP[pass], 0                          Predictor
+  S → • Be[pl] NP[pl,nom] VP[pass], 0                          Predictor
+  S → • WhPro VP[sg], 0                                        Predictor
+  S → • WhPro Do[sg] NP[sg,nom] VGap, 0                        Predictor
+  S → • WhPro Do[pl] NP[pl,nom] VGap, 0                        Predictor
+  S → • WhAdv Be[sg] NP[sg,nom], 0                             Predictor
+  S → • WhAdv Be[pl] NP[pl,nom], 0                             Predictor
+  S → • WhAdv Do[sg] NP[sg,nom] VP[base], 0                    Predictor
+  S → • WhAdv Do[pl] NP[pl,nom] VP[base], 0                    Predictor
+  S → • WhAdv Modal NP[sg,nom] VP[base], 0                     Predictor
+  S → • WhAdv Modal NP[pl,nom] VP[base], 0                     Predictor
+  Sd → • NP[sg,nom] VP[sg], 0                                  Predictor
+  Sd → • NP[pl,nom] VP[pl], 0                                  Predictor
+  VP[base] → • V[base,iv], 0                                   Predictor
+  VP[base] → • V[base,tv] NP[sg,acc], 0                        Predictor
+  VP[base] → • V[base,tv] NP[pl,acc], 0                        Predictor
+  VP[base] → • V[base,dtv] NP[sg,acc] NP[sg,acc], 0            Predictor
+  VP[base] → • V[base,dtv] NP[sg,acc] NP[pl,acc], 0            Predictor
+  VP[base] → • V[base,dtv] NP[pl,acc] NP[sg,acc], 0            Predictor
+  VP[base] → • V[base,dtv] NP[pl,acc] NP[pl,acc], 0            Predictor
+  VP[base] → • V[base,sc] SBar, 0                              Predictor
+  VP[base] → • V[base,pp] PP, 0                                Predictor
+  VP[base] → • VP[base] PP, 0                                  Predictor
+  VP[base] → • VP[base] AdvP, 0                                Predictor
+  VP[base] → • AdvP VP[base], 0                                Predictor
+  VP[base] → • VP[base] Conj VP[base], 0                       Predictor
+  NP[sg,nom] → • Pro[sg,nom], 0                                Predictor
+  NP[sg,nom] → • Det[sg] Nom[sg], 0                            Predictor
+  NP[sg,nom] → • NP[sg,nom] PP, 0                              Predictor
+  NP[sg,nom] → • NP[sg,nom] RelCl[sg], 0                       Predictor
+  NP[pl,nom] → • Pro[pl,nom], 0                                Predictor
+  NP[pl,nom] → • Det[pl] Nom[pl], 0                            Predictor
+  NP[pl,nom] → • Nom[pl], 0                                    Predictor
+  NP[pl,nom] → • NP[pl,nom] PP, 0                              Predictor
+  NP[pl,nom] → • NP[pl,nom] RelCl[pl], 0                       Predictor
+  NP[pl,nom] → • NP[sg,nom] Conj NP[sg,nom], 0                 Predictor
+  NP[pl,nom] → • NP[sg,nom] Conj NP[pl,nom], 0                 Predictor
+  NP[pl,nom] → • NP[pl,nom] Conj NP[sg,nom], 0                 Predictor
+  NP[pl,nom] → • NP[pl,nom] Conj NP[pl,nom], 0                 Predictor
+  AdvP → • Adv, 0                                              Predictor
+  Nom[pl] → • N[pl], 0                                         Predictor
+  Nom[pl] → • AP Nom[pl], 0                                    Predictor
+  Nom[pl] → • N[sg] Nom[pl], 0                                 Predictor
+  AP → • Adj, 0                                                Predictor
+  AP → • AdvP Adj, 0                                           Predictor
+
+S[1]
+  NP[sg,nom] → Det[sg] • Nom[sg], 0                            Scanner
+  NP[pl,nom] → Det[pl] • Nom[pl], 0                            Scanner
+  Nom[sg] → • N[sg], 1                                         Predictor
+  Nom[sg] → • AP Nom[sg], 1                                    Predictor
+  Nom[sg] → • N[sg] Nom[sg], 1                                 Predictor
+  Nom[pl] → • N[pl], 1                                         Predictor
+  Nom[pl] → • AP Nom[pl], 1                                    Predictor
+  Nom[pl] → • N[sg] Nom[pl], 1                                 Predictor
+  AP → • Adj, 1                                                Predictor
+  AP → • AdvP Adj, 1                                           Predictor
+  AdvP → • Adv, 1                                              Predictor
+
+S[2]
+  Nom[sg] → N[sg] •, 1                                         Scanner
+  Nom[sg] → N[sg] • Nom[sg], 1                                 Scanner
+  Nom[pl] → N[sg] • Nom[pl], 1                                 Scanner
+  NP[sg,nom] → Det[sg] Nom[sg] •, 0                            Completer
+  Nom[sg] → • N[sg], 2                                         Predictor
+  Nom[sg] → • AP Nom[sg], 2                                    Predictor
+  Nom[sg] → • N[sg] Nom[sg], 2                                 Predictor
+  Nom[pl] → • N[pl], 2                                         Predictor
+  Nom[pl] → • AP Nom[pl], 2                                    Predictor
+  Nom[pl] → • N[sg] Nom[pl], 2                                 Predictor
+  Sd → NP[sg,nom] • VP[sg], 0                                  Completer
+  NP[sg,nom] → NP[sg,nom] • PP, 0                              Completer
+  NP[sg,nom] → NP[sg,nom] • RelCl[sg], 0                       Completer
+  NP[pl,nom] → NP[sg,nom] • Conj NP[sg,nom], 0                 Completer
+  NP[pl,nom] → NP[sg,nom] • Conj NP[pl,nom], 0                 Completer
+  AP → • Adj, 2                                                Predictor
+  AP → • AdvP Adj, 2                                           Predictor
+  VP[sg] → • V[sg,iv], 2                                       Predictor
+  VP[sg] → • V[sg,tv] NP[sg,acc], 2                            Predictor
+  VP[sg] → • V[sg,tv] NP[pl,acc], 2                            Predictor
+  VP[sg] → • V[sg,dtv] NP[sg,acc] NP[sg,acc], 2                Predictor
+  VP[sg] → • V[sg,dtv] NP[sg,acc] NP[pl,acc], 2                Predictor
+  VP[sg] → • V[sg,dtv] NP[pl,acc] NP[sg,acc], 2                Predictor
+  VP[sg] → • V[sg,dtv] NP[pl,acc] NP[pl,acc], 2                Predictor
+  VP[sg] → • V[sg,sc] SBar, 2                                  Predictor
+  VP[sg] → • V[sg,pp] PP, 2                                    Predictor
+  VP[sg] → • VP[sg] PP, 2                                      Predictor
+  VP[sg] → • VP[sg] AdvP, 2                                    Predictor
+  VP[sg] → • AdvP VP[sg], 2                                    Predictor
+  VP[sg] → • VP[sg] Conj VP[sg], 2                             Predictor
+  VP[sg] → • Modal VP[base], 2                                 Predictor
+  VP[sg] → • Have[sg] VP[ppart], 2                             Predictor
+  VP[sg] → • Have[sg] Been VP[pass], 2                         Predictor
+  VP[sg] → • Be[sg] VP[pass], 2                                Predictor
+  VP[sg] → • Be[sg] AP, 2                                      Predictor
+  VP[sg] → • Be[sg] PP, 2                                      Predictor
+  PP → • P NP[sg,acc], 2                                       Predictor
+  PP → • P NP[pl,acc], 2                                       Predictor
+  PP → • P N[sg], 2                                            Predictor
+  RelCl[sg] → • That VP[sg], 2                                 Predictor
+  RelCl[sg] → • That NP[sg,nom] VGap[sg], 2                    Predictor
+  RelCl[sg] → • That NP[pl,nom] VGap[pl], 2                    Predictor
+  AdvP → • Adv, 2                                              Predictor
+
+S[3]
+  VP[sg] → V[sg,tv] • NP[sg,acc], 2                            Scanner
+  VP[sg] → V[sg,tv] • NP[pl,acc], 2                            Scanner
+  VP[sg] → V[sg,dtv] • NP[sg,acc] NP[sg,acc], 2                Scanner
+  VP[sg] → V[sg,dtv] • NP[sg,acc] NP[pl,acc], 2                Scanner
+  VP[sg] → V[sg,dtv] • NP[pl,acc] NP[sg,acc], 2                Scanner
+  VP[sg] → V[sg,dtv] • NP[pl,acc] NP[pl,acc], 2                Scanner
+  NP[sg,acc] → • Pro[sg,acc], 3                                Predictor
+  NP[sg,acc] → • Det[sg] Nom[sg], 3                            Predictor
+  NP[sg,acc] → • NP[sg,acc] PP, 3                              Predictor
+  NP[sg,acc] → • NP[sg,acc] RelCl[sg], 3                       Predictor
+  NP[pl,acc] → • Pro[pl,acc], 3                                Predictor
+  NP[pl,acc] → • Det[pl] Nom[pl], 3                            Predictor
+  NP[pl,acc] → • Nom[pl], 3                                    Predictor
+  NP[pl,acc] → • NP[pl,acc] PP, 3                              Predictor
+  NP[pl,acc] → • NP[pl,acc] RelCl[pl], 3                       Predictor
+  NP[pl,acc] → • NP[sg,acc] Conj NP[sg,acc], 3                 Predictor
+  NP[pl,acc] → • NP[sg,acc] Conj NP[pl,acc], 3                 Predictor
+  NP[pl,acc] → • NP[pl,acc] Conj NP[sg,acc], 3                 Predictor
+  NP[pl,acc] → • NP[pl,acc] Conj NP[pl,acc], 3                 Predictor
+  Nom[pl] → • N[pl], 3                                         Predictor
+  Nom[pl] → • AP Nom[pl], 3                                    Predictor
+  Nom[pl] → • N[sg] Nom[pl], 3                                 Predictor
+  AP → • Adj, 3                                                Predictor
+  AP → • AdvP Adj, 3                                           Predictor
+  AdvP → • Adv, 3                                              Predictor
+
+S[4]
+  NP[sg,acc] → Pro[sg,acc] •, 3                                Scanner
+  VP[sg] → V[sg,tv] NP[sg,acc] •, 2                            Completer
+  VP[sg] → V[sg,dtv] NP[sg,acc] • NP[sg,acc], 2                Completer
+  VP[sg] → V[sg,dtv] NP[sg,acc] • NP[pl,acc], 2                Completer
+  NP[sg,acc] → NP[sg,acc] • PP, 3                              Completer
+  NP[sg,acc] → NP[sg,acc] • RelCl[sg], 3                       Completer
+  NP[pl,acc] → NP[sg,acc] • Conj NP[sg,acc], 3                 Completer
+  NP[pl,acc] → NP[sg,acc] • Conj NP[pl,acc], 3                 Completer
+  Sd → NP[sg,nom] VP[sg] •, 0                                  Completer
+  VP[sg] → VP[sg] • PP, 2                                      Completer
+  VP[sg] → VP[sg] • AdvP, 2                                    Completer
+  VP[sg] → VP[sg] • Conj VP[sg], 2                             Completer
+  NP[sg,acc] → • Pro[sg,acc], 4                                Predictor
+  NP[sg,acc] → • Det[sg] Nom[sg], 4                            Predictor
+  NP[sg,acc] → • NP[sg,acc] PP, 4                              Predictor
+  NP[sg,acc] → • NP[sg,acc] RelCl[sg], 4                       Predictor
+  NP[pl,acc] → • Pro[pl,acc], 4                                Predictor
+  NP[pl,acc] → • Det[pl] Nom[pl], 4                            Predictor
+  NP[pl,acc] → • Nom[pl], 4                                    Predictor
+  NP[pl,acc] → • NP[pl,acc] PP, 4                              Predictor
+  NP[pl,acc] → • NP[pl,acc] RelCl[pl], 4                       Predictor
+  NP[pl,acc] → • NP[sg,acc] Conj NP[sg,acc], 4                 Predictor
+  NP[pl,acc] → • NP[sg,acc] Conj NP[pl,acc], 4                 Predictor
+  NP[pl,acc] → • NP[pl,acc] Conj NP[sg,acc], 4                 Predictor
+  NP[pl,acc] → • NP[pl,acc] Conj NP[pl,acc], 4                 Predictor
+  PP → • P NP[sg,acc], 4                                       Predictor
+  PP → • P NP[pl,acc], 4                                       Predictor
+  PP → • P N[sg], 4                                            Predictor
+  RelCl[sg] → • That VP[sg], 4                                 Predictor
+  RelCl[sg] → • That NP[sg,nom] VGap[sg], 4                    Predictor
+  RelCl[sg] → • That NP[pl,nom] VGap[pl], 4                    Predictor
+  S → Sd •, 0                                                  Completer
+  AdvP → • Adv, 4                                              Predictor
+  Nom[pl] → • N[pl], 4                                         Predictor
+  Nom[pl] → • AP Nom[pl], 4                                    Predictor
+  Nom[pl] → • N[sg] Nom[pl], 4                                 Predictor
+  S → S • Conj S, 0                                            Completer
+  AP → • Adj, 4                                                Predictor
+  AP → • AdvP Adj, 4                                           Predictor
+
+S[5]
+  NP[sg,acc] → Det[sg] • Nom[sg], 4                            Scanner
+  NP[pl,acc] → Det[pl] • Nom[pl], 4                            Scanner
+  Nom[sg] → • N[sg], 5                                         Predictor
+  Nom[sg] → • AP Nom[sg], 5                                    Predictor
+  Nom[sg] → • N[sg] Nom[sg], 5                                 Predictor
+  Nom[pl] → • N[pl], 5                                         Predictor
+  Nom[pl] → • AP Nom[pl], 5                                    Predictor
+  Nom[pl] → • N[sg] Nom[pl], 5                                 Predictor
+  AP → • Adj, 5                                                Predictor
+  AP → • AdvP Adj, 5                                           Predictor
+  AdvP → • Adv, 5                                              Predictor
+
+S[6]
+  Nom[sg] → N[sg] •, 5                                         Scanner
+  Nom[sg] → N[sg] • Nom[sg], 5                                 Scanner
+  Nom[pl] → N[sg] • Nom[pl], 5                                 Scanner
+  NP[sg,acc] → Det[sg] Nom[sg] •, 4                            Completer
+  Nom[sg] → • N[sg], 6                                         Predictor
+  Nom[sg] → • AP Nom[sg], 6                                    Predictor
+  Nom[sg] → • N[sg] Nom[sg], 6                                 Predictor
+  Nom[pl] → • N[pl], 6                                         Predictor
+  Nom[pl] → • AP Nom[pl], 6                                    Predictor
+  Nom[pl] → • N[sg] Nom[pl], 6                                 Predictor
+  VP[sg] → V[sg,dtv] NP[sg,acc] NP[sg,acc] •, 2                Completer
+  NP[sg,acc] → NP[sg,acc] • PP, 4                              Completer
+  NP[sg,acc] → NP[sg,acc] • RelCl[sg], 4                       Completer
+  NP[pl,acc] → NP[sg,acc] • Conj NP[sg,acc], 4                 Completer
+  NP[pl,acc] → NP[sg,acc] • Conj NP[pl,acc], 4                 Completer
+  AP → • Adj, 6                                                Predictor
+  AP → • AdvP Adj, 6                                           Predictor
+  Sd → NP[sg,nom] VP[sg] •, 0                                  Completer
+  VP[sg] → VP[sg] • PP, 2                                      Completer
+  VP[sg] → VP[sg] • AdvP, 2                                    Completer
+  VP[sg] → VP[sg] • Conj VP[sg], 2                             Completer
+  PP → • P NP[sg,acc], 6                                       Predictor
+  PP → • P NP[pl,acc], 6                                       Predictor
+  PP → • P N[sg], 6                                            Predictor
+  RelCl[sg] → • That VP[sg], 6                                 Predictor
+  RelCl[sg] → • That NP[sg,nom] VGap[sg], 6                    Predictor
+  RelCl[sg] → • That NP[pl,nom] VGap[pl], 6                    Predictor
+  AdvP → • Adv, 6                                              Predictor
+  S → Sd •, 0                                                  Completer
+  S → S • Conj S, 0                                            Completer
